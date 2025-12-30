@@ -43,4 +43,4 @@ SET grade=9
 WHERE student_id="SV2" AND course_id="KH3";
 SELECT full_name,email,phone FROM Student;
 DELETE FROM Course WHERE course_id="KH1";
--- Bao loi vi KH1 dang duong su dung trong Enrollment thong qua FOREIGN KEY nen khong xoa duoc de dam bao toan ven du lieu
+-- Báo lỗi vì khóa học KH1 đang được sử dụng trong bảng Enrollment thông qua ràng buộc FOREIGN KEY, nên không thể xóa để đảm bảo toàn vẹn dữ liệu
